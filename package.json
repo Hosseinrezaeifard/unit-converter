@@ -1,0 +1,30 @@
+{
+  "name": "unit-converter",
+  "version": "1.0.0",
+  "description": "A comprehensive unit converter supporting length, speed, temperature, volume, and weight conversions",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "start": "node src/demo.js",
+    "dev": "node --watch src/demo.js"
+  },
+  "keywords": [
+    "unit-converter",
+    "javascript",
+    "conversion",
+    "length",
+    "speed",
+    "temperature",
+    "volume",
+    "weight"
+  ],
+  "author": "Unit Converter Team",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
